@@ -1,9 +1,9 @@
 Welcome to the Journeyers wiki!
 
 Draft: <br>
-Some of the questions planned at this point in the "Context analysis" part of the project.<br>
+Some of the questions planned, at this point, in the "Context analysis" part of the project.<br>
 
-As an individual, what problem am I trying to solve?
+As an individual: what problem am I trying to solve?
 * A balance issue?
    * To balance studies and household life?
    * To balance accessing income and household life?
