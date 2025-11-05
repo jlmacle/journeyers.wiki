@@ -7,6 +7,18 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * Do I need to further the context analysis?
 
 
-Process-supported awareness of other persons' comfort zone:
-* A color-coded status (green, yellow, red?) for everyone's comfort zone 
-* Status updated on visual clues as a part of the problem-solving process 
+***
+
+Draft process: 
+
+* The problem to be solved is being displayed
+
+* The comfort zone statuses are being displayed
+   * A modifiable color-coded status (green, yellow, red?) for everyone's comfort zone 
+   * Status updated on visual clues as a part of the problem-solving process 
+
+* The solutions brought during brainstorming have been welcome in the list of potential solution
+
+* The proposed solutions are evaluated
+
+to be completed.
