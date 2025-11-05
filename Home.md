@@ -28,6 +28,7 @@ As an individual, what problem am I trying to solve?
 As a member of groups/teams: what problem(s) are we trying to solve?
 
 * Am I trying to solve the same problem(s) as my groups/teams?
-* 
-* 
+* Is entering the group problem-solving process consistent with harmony at home?
+* Is entering the group problem-solving process consistent with appreciability at work?
+* Is entering the group problem-solving process consistent with my income earning ability?
 
