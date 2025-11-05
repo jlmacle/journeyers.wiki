@@ -11,16 +11,16 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 
 Draft process: 
 
-* The problem to be solved is being displayed
+* The problem to be solved is being displayed.
 
-* The comfort zone statuses are being displayed
-   * A modifiable color-coded status (green, yellow, red?) for everyone's comfort zone 
-   * Status updated on visual clues as a part of the problem-solving process 
+* The comfort zone statuses are being displayed.
+   * A modifiable color-coded status (green, yellow, red?) for everyone's comfort zone.
+   * Status updated on visual clues as a part of the problem-solving process.
 
-* The solutions brought during brainstorming have been welcome in the list of potential solution
+* The solutions brought during brainstorming have been welcome in the list of potential solution.
 
 * The proposed solutions are evaluated:
-   * Potentially, a solution is candidate for an implementation. <br>
+   * Potentially, a solution is candidate for an implementation.
       * The effectiveness of the implemented solution is later evaluated.
    * If needed, some more individual research needs to be done to find more potential solutions.
 
