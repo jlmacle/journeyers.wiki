@@ -1,4 +1,4 @@
-Welcome to the journeyers wiki!
+Welcome to the Journeyers wiki!
 
 Draft: <br>
 Some of the questions planned at this point in the "Context analysis" part of the project.<br>
