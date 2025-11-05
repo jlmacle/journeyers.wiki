@@ -21,6 +21,6 @@ Draft process:
 
 * The proposed solutions are evaluated:
    * Potentially, a solution is candidate for an implementation. <br>
-      * The effectiveness of the implemented solution is later evaluated
+      * The effectiveness of the implemented solution is later evaluated.
    * If needed, some more individual research needs to be done to find more potential solutions.
 
