@@ -19,7 +19,7 @@ Draft process:
 
 * The solutions brought during brainstorming have been welcome in the list of potential solution
 
-* The proposed solutions are evaluated before a potential implementation. <br>
-If needed, some more individual research to find more potential solutions.
+* The proposed solutions are evaluated:
+   * Potentially, a solution is candidate for an implementation. <br>
+   * If needed, some more individual research needs to be done to find more potential solutions.
 
-to be completed.
