@@ -1,4 +1,4 @@
-Draft:<br>
+# Draft questioning
 Some of the questions planned, at this point, in the "Group problem-solving" part of the project.
 
 * Is the context analysis done?
@@ -10,7 +10,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 
 ***
 
-Draft process: 
+# Draft process 
 
 * The problem to be solved is being displayed.
 
