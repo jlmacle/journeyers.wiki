@@ -10,9 +10,6 @@ As an individual: what problem am I trying to solve?
    * To balance earning an income and household life?
    * To balance helping others and household life?
 
-* A household quality of life issue?
-   * To solve a need for the journey to be lighter at home?
-
 * A workplace issue?
    * To solve a need to be more appreciated at work?
    * To solve a need to remain appreciated at work?
