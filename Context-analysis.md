@@ -1,7 +1,6 @@
-Welcome to the Journeyers wiki!
-
 # Draft questioning <br>
-Some of the questions planned, at this point, in the "Context analysis" part of the project.<br>
+Some of the questions planned, at this point, in the "Context analysis" part of the project.
+(The questioning is meant to mind the stability of a household)<br>
 
 As an individual: what problem am I trying to solve?
 * A balance issue?
