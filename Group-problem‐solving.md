@@ -22,6 +22,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * Stakeholders check their potential solutions against a list of criteria before offering their solution to the group.
 
 * Stakeholders check their ability to receive the solutions offered respectfully.
+   * Process stopped if necessary.
 
 * The solutions brought during brainstorming are welcome in the list of potential solution.
 
