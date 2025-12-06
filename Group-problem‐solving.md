@@ -17,6 +17,9 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * The comfort zone statuses are being displayed.
    * A modifiable color-coded status (green, yellow, red?) for everyone's comfort zone.
    * Status updated on visual clues as a part of the problem-solving process.
+   * Process stopped if necessary.
+
+* stakeholders check their potential solutions against a list of criteria before bringing offering their solution to the group.
 
 * The solutions brought during brainstorming have been welcome in the list of potential solution.
 
