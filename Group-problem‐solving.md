@@ -24,7 +24,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * Stakeholders check their ability to receive the solutions offered respectfully.
    * Process stopped if necessary.
 
-* The solutions brought during brainstorming are welcome in the list of potential solution.
+* The solutions brought during brainstorming are welcome in the list of potential solutions.
 
 * The proposed solutions are evaluated:
    * Potentially, a solution is candidate for an implementation.
