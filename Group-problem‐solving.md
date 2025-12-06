@@ -29,5 +29,5 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * The proposed solutions are evaluated:
    * Potentially, a solution is candidate for an implementation.
       * The effectiveness of the implemented solution is later evaluated.
-   * If needed, some more individual research is done to find more potential solutions.
+   * If needed, some more research is done to find more potential solutions.
 
