@@ -17,8 +17,6 @@ As an individual: what problem am I trying to solve?
    * To solve a need to be more appreciated at work?
    * To solve a need to remain appreciated at work?
 
-* A decrease in social ability issue?
-
 * A legacy issue?
    * To have better legacies to leave to our children/others?
 
