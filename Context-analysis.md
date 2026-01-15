@@ -1,6 +1,6 @@
 # Draft questioning <br>
 Some of the questions planned, at this point, in the "Context analysis" part of the project.<br>
-(The questioning is meant to mind the stability of a household)<br>
+(The questioning is meant to mind the stability of a household.)<br>
 <br>
 
 How does my indivdual problem relate to my main teams (household, study places, workplaces)?
