@@ -1,0 +1,1 @@
+Once your context analysis is exported in CSV format, you can import it in a spreadsheet software, and later link the produced file in a mind-mapping software if you use one.
