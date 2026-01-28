@@ -3,7 +3,8 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 
 * Is the context analysis done?
 * Is the group open to use the app for group problem-solving? 
-* Is the group emotionally ready to problem-solve?
+* Is the group emotionally ready to problem-solve? 
+* Should we use indirect communication to group problem-solve?
 * Do we agree on the problem needed to be solved?
 * Do we need to further the context analysis?
 
