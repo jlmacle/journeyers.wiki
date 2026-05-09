@@ -4,6 +4,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * Is our context analysis done?
 * Is the group open to using the app for group problem-solving?
 * Is the group emotionally ready to problem-solve?
+* Can we get feedback about people’s emotions?
 * Did we agree on what to do if emotions become problematic?
 * Do we agree on the problem that needs to be solved?
 * Did we agree on the order in which to offer the solutions?
