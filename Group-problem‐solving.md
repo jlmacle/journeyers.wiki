@@ -8,6 +8,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * Did we agree on what to do if emotions become problematic?
 * Do we agree on the problem that needs to be solved?
 * Did we agree on the order in which to offer the solutions?
+* Can we find reasons why presenting or receiving solutions in a neutral tone could be important?
 * Do we need to further our context analysis?
 
 
