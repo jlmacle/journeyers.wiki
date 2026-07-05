@@ -29,9 +29,10 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
    * Process stopped if necessary.
    * Is there a need for group problem-solving using indirect communication? 
 
-* The solutions brought during brainstorming are welcome in the list of potential solutions.
+* The ideas brought during brainstorming are welcome in the list of potential solutions.
 
-* The proposed solutions are evaluated:
+* The proposed ideas are evaluated.
+   * Potential solutions are kept
    * Potentially, a solution is candidate for an implementation.
       * The effectiveness of the implemented solution is later evaluated.
    * If needed, some more research is done to find more potential solutions.
