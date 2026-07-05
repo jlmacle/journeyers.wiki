@@ -27,7 +27,6 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 
 * Stakeholders check their ability to receive respectfully the ideas offered .
    * Process stopped if necessary.
-   * Is there a need for group problem-solving using indirect communication? 
 
 * The ideas brought during brainstorming are welcome in the list of potential solutions.
 
