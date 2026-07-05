@@ -23,7 +23,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
    * Status updated on visual clues as a part of the problem-solving process.
    * Process stopped if necessary.
 
-* Stakeholders check their idea against a list of criteria before offering their idea to the group.
+* Stakeholders check their ideas against a list of criteria before offering their idea to the group.
 
 * Stakeholders check their ability to receive respectfully the ideas offered .
    * Process stopped if necessary.
