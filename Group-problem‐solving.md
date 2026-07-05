@@ -19,7 +19,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * The problem to be solved is being displayed.
 
 * The comfort zone statuses are being displayed.
-   * A modifiable color-coded status (green, yellow, red?) for everyone's comfort zone.
+   * A modifiable color-coded status (green, yellow, red) for everyone's comfort zone.
    * Status updated on visual clues as a part of the problem-solving process.
    * Process stopped if necessary.
 
