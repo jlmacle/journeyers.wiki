@@ -3,7 +3,7 @@ Some of the questions planned, at this point, in the "Context analysis" part of 
 (The questioning is meant to mind the stability of a household.)<br>
 <br>
 
-How does my indivdual problem relate to my main teams (household, study places, workplaces)?
+How does my individual problem relate to my main teams (household, study places, workplaces)?
 ***
 
 As an individual: what problem am I trying to solve?
