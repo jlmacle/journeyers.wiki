@@ -18,7 +18,7 @@ As an individual: what problem am I trying to solve?
    * To solve a need to remain appreciated at work?
 
 * A legacy issue?
-   * To have better legacies to leave to our children/others?
+   * To have a better legacy to leave to my children/others?
 
 * Is the issue of another type?
 
