@@ -21,7 +21,7 @@ Some of the questions planned, at this point, in the "Group problem-solving" par
 * The comfort zone statuses are being monitored.
    * Process stopped if necessary.
 
-* Stakeholders check their ability to receive respectfully the ideas offered .
+* Stakeholders check their ability to receive respectfully the ideas offered.
    * Process stopped if necessary.
 
 * The ideas brought during brainstorming are welcome in the list of potential solutions.
