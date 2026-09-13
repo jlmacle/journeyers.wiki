@@ -6,7 +6,7 @@ The questions also relate to problem-solving towards:
 - Harmony in the household
 - Appreciability at the workplace
 - Being considerate towards others within constraints 
-<br>
+
 
 ***
 
