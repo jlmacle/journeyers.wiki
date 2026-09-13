@@ -8,7 +8,6 @@ The questions also relate to problem-solving towards:
 - Being considerate towards others within constraints 
 <br>
 
-How does my individual problem relate to my main teams (household, study places, workplaces)?
 ***
 
 As an individual: what problem am I trying to solve?
