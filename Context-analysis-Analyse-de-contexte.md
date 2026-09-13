@@ -64,7 +64,7 @@ En tant qu'individu: quel problème dois-je résoudre ?
    
 * Est-ce un autre type de problème ?
 <hr>
-En tant que membre de groupes/équipes: Quel(s) problème(s) devons-nous résoudre ?
+En tant que membre de groupes/équipes: quel(s) problème(s) devons-nous résoudre ?
 
 * Quel(s) problème(s) nos groupes/équipes essayent de résoudre ?
 * Est-ce que j'essaie de résoudre les mêmes problèmes que mes groupes/équipes ?
