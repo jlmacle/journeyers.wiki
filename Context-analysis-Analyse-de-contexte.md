@@ -29,6 +29,7 @@ As an individual: what problem am I trying to solve?
 <hr>
 As a member of groups/teams: what problem(s) are we trying to solve?
 
+* What problem(s) are my groups/teams trying to solve?
 * Am I trying to solve the same problem(s) as my groups/teams?
 * Is entering the group problem-solving process consistent with harmony at home?
 * Is entering the group problem-solving process consistent with appreciability at work?
@@ -66,6 +67,7 @@ En tant qu'individu: quel problème dois-je résoudre ?
 <hr>
 En tant que membre de groupes/équipes: quel(s) problème(s) devons-nous résoudre ?
 
+* Quel(s) problème(s) nos groupes/équipes essayent de résoudre ?
 * Est-ce que j'essaie de résoudre les mêmes problèmes que mes groupes/équipes ?
 * Est-ce que participer à ce processus de résolution de problème en groupe est cohérent avec l'harmonie dans le foyer ?
 * Est-ce que participer à ce processus de résolution de problème en groupe est cohérent avec rester apprécié(e) au travail ?
